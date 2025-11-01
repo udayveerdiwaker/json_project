@@ -88,8 +88,8 @@ $storedValue = $data['choice'] ?? 'false';
 
 
                 <label>
-                    <input type="radio" name="choice" value="shiv_name"
-                        <?= $storedValue === 'shiv_name' ? 'checked' : '' ?>> shiv_name
+                    <input type="radio" name="choice" value="Shiva" <?= $storedValue === 'Shiva' ? 'checked' : '' ?>>
+                    Shiva
                 </label>
 
                 <br />
@@ -97,10 +97,10 @@ $storedValue = $data['choice'] ?? 'false';
         <div>
             <br />change name
             <select name="name">
-                <option value="shiv" <?php echo ($data['name']== 'shiv')? 'selected':''?>>
-                    shiv</option>
-                <option value="shiva" <?php echo ($data['name']== 'shiva')? 'selected':''?>>
-                    shiva</option>
+                <option value="Diwaker" <?php echo ($data['name']== 'Diwaker')? 'selected':''?>>
+                    Diwaker</option>
+                <option value="Kashayap" <?php echo ($data['name']== 'Kashayap')? 'selected':''?>>
+                    Kashayap</option>
             </select>
             <br />
 
