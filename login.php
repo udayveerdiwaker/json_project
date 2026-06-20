@@ -15,7 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         // Authentication successful
         $_SESSION['loggedin'] = true;
         $_SESSION['username'] = $username;
-        header('Location: index.php');
+        header('Location: index');
         exit;
     } else {
         $error = 'Invalid username or password';
@@ -428,7 +428,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                     <span>Or sign in with credentials</span>
                 </div>
 
-                <form method="post" action="login.php">
+                <form method="post" action="login">
                     <div class="form-group">
                         <div class="input-with-icon">
                             <i class="fas fa-user"></i>

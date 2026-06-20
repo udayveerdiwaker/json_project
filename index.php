@@ -3,7 +3,7 @@ session_start();
 
 // Check if user is logged in
 if (!isset($_SESSION['loggedin']) || $_SESSION['loggedin'] !== true) {
-    header('Location: login.php');
+    header('Location: login');
     exit;
 }
 
@@ -460,7 +460,7 @@ $storedNotifications = $data['notifications'] ?? 'false';
 
         <div class="footer">
             <p>Dashboard System &copy; <?php echo date('Y'); ?> |
-                <a href="logout.php" class="btn btn-logout"
+                <a href="logout" class="btn btn-logout"
                     style="display: inline-block; padding: 8px 15px; margin-left: 10px;">
                     <i class="fas fa-sign-out-alt"></i> Logout
                 </a>

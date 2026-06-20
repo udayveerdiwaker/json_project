@@ -451,7 +451,7 @@
             password: document.getElementById('password').value
         };
 
-        const response = await fetch('register.php', {
+        const response = await fetch('register', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'

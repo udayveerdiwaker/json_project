@@ -3,7 +3,7 @@ session_start();
 
 // Check if user is logged in
 if (!isset($_SESSION['loggedin']) || $_SESSION['loggedin'] !== true) {
-    header('Location: login.php');
+    header('Location: login');
     exit;
 }
 
@@ -125,7 +125,7 @@ $storedValue = $data['choice'] ?? 'false';
         <br>
         <br>
 
-        <p><a href="logout.php">Logout</a></p>
+        <p><a href="logout">Logout</a></p>
     </div>
 </body>
 
